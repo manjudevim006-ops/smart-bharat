@@ -1,0 +1,142 @@
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#f4f8ff;
+}
+
+/* Navigation */
+
+nav{
+    background:#0b5ed7;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 40px;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:25px;
+    margin:0;
+    padding:0;
+}
+
+nav li{
+    cursor:pointer;
+    font-weight:bold;
+}
+
+/* Hero */
+
+.hero{
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+    padding:80px;
+}
+
+.left{
+    width:50%;
+}
+
+.left h1{
+    color:#0b5ed7;
+    font-size:55px;
+}
+
+.left p{
+    font-size:22px;
+    color:#555;
+    line-height:35px;
+}
+
+button{
+    background:#0b5ed7;
+    color:white;
+    border:none;
+    padding:15px 30px;
+    margin-top:20px;
+    margin-right:15px;
+    font-size:18px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#084298;
+}
+
+/* Features */
+
+.features{
+    padding:60px;
+    text-align:center;
+}
+
+.features h2{
+    font-size:40px;
+    color:#0b5ed7;
+    margin-bottom:40px;
+}
+
+.card-container{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h3{
+    color:#0b5ed7;
+}
+
+.card p{
+    color:#555;
+}
+/* Government Services */
+
+.services{
+    padding:60px;
+    text-align:center;
+}
+
+.services h2{
+    color:#0b5ed7;
+    font-size:40px;
+    margin-bottom:40px;
+}
+
+.service-container{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+}
+
+.service-card{
+    background:white;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    font-size:22px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.service-card:hover{
+    transform:scale(1.05);
+    background:#0b5ed7;
+    color:white;
+}

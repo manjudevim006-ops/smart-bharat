@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart Bharat AI</title>
+<link rel="stylesheet" href="css/style.css">
+
+<style>
+
+body{
+    background:#f4f8ff;
+}
+
+.chat-container{
+    width:80%;
+    margin:40px auto;
+    background:white;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+    padding:20px;
+}
+
+#chatBox{
+    height:400px;
+    overflow-y:auto;
+    border:1px solid #ddd;
+    padding:15px;
+    border-radius:10px;
+    margin-bottom:20px;
+}
+
+input{
+    width:80%;
+    padding:15px;
+    font-size:18px;
+}
+
+.send-btn{
+    padding:15px 25px;
+}
+
+.bot{
+    background:#e9ecef;
+    padding:10px;
+    margin:10px;
+    border-radius:10px;
+}
+
+.user{
+    background:#0b5ed7;
+    color:white;
+    padding:10px;
+    margin:10px;
+    border-radius:10px;
+    text-align:right;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<h2>🇮🇳 Smart Bharat</h2>
+
+</nav>
+
+<div class="chat-container">
+
+<h1>🤖 Smart Bharat AI Assistant</h1>
+
+<div id="chatBox">
+
+<div class="bot">
+Hello! 👋 Ask me about Aadhaar, Passport, Driving Licence or Voter ID.
+</div>
+
+</div>
+
+<input
+id="question"
+placeholder="Ask your question...">
+
+<button class="send-btn" onclick="sendMessage()">
+Send
+</button>
+
+</div>
+
+<script src="js/chatbot.js"></script>
+
+</body>
+</html>
